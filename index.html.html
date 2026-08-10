@@ -1,0 +1,1409 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atlas Spine — Expert Spine Consultation for Gulf Patients</title>
+<meta name="description" content="A fellowship-trained American spine surgeon offering independent second opinions for patients across the UAE and Gulf region. Surgery or no surgery — a clear answer.">
+<link rel="canonical" href="https://atlasspineuae.com">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://atlasspineuae.com">
+<meta property="og:title" content="Atlas Spine — Expert Spine Consultation">
+<meta property="og:description" content="A fellowship-trained American spine surgeon offering independent second opinions for patients across the UAE and Gulf region.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Calendly -->
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --warm-white: #FAFAF8;
+  --paper: #F4F2EE;
+  --ink: #1C1C1A;
+  --ink-mid: #4A4845;
+  --ink-faint: #9A9690;
+  --gold: #B8975A;
+  --gold-light: #D4B483;
+  --gold-pale: #F0E8D8;
+  --slate: #2C3440;
+  --rule: #E4E0D8;
+  --serif: 'Cormorant Garamond', 'Georgia', serif;
+  --sans: 'Jost', system-ui, sans-serif;
+  --arabic: 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--warm-white);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  font-weight: 300;
+}
+
+/* ── NAVIGATION ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 3rem;
+  height: 72px;
+  background: rgba(250,250,248,0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--rule);
+}
+.nav-logo {
+  display: flex; align-items: baseline; gap: 0.5rem;
+  text-decoration: none;
+}
+.nav-logo-en {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+}
+.nav-logo-ar {
+  font-family: var(--arabic);
+  font-size: 1rem;
+  color: var(--gold);
+  font-weight: 400;
+}
+.nav-right {
+  display: flex; align-items: center; gap: 2rem;
+}
+.nav-link {
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-mid);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-link:hover { color: var(--gold); }
+.nav-cta {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 0.55rem 1.5rem;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s;
+  text-decoration: none;
+  display: inline-block;
+}
+.nav-cta:hover {
+  background: var(--gold);
+  color: var(--warm-white);
+}
+
+/* ── HERO ── */
+#hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-top: 72px;
+}
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6rem 4rem 6rem 3rem;
+  position: relative;
+}
+.hero-left::after {
+  content: '';
+  position: absolute;
+  right: 0; top: 15%; bottom: 15%;
+  width: 1px;
+  background: linear-gradient(transparent, var(--rule), var(--rule), transparent);
+}
+.hero-eyebrow {
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.hero-eyebrow::before {
+  content: '';
+  display: block;
+  width: 40px; height: 1px;
+  background: var(--gold);
+  opacity: 0.6;
+}
+.hero-headline-en {
+  font-family: var(--serif);
+  font-size: clamp(3rem, 5vw, 5rem);
+  font-weight: 300;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+.hero-headline-en em {
+  font-style: italic;
+  color: var(--gold);
+}
+.hero-headline-ar {
+  font-family: var(--arabic);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 400;
+  color: var(--ink-mid);
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+  direction: rtl;
+  text-align: right;
+}
+.hero-sub {
+  font-size: 0.88rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.8;
+  max-width: 420px;
+  margin-bottom: 3rem;
+}
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.btn-gold {
+  background: var(--gold);
+  color: var(--warm-white);
+  border: none;
+  padding: 1rem 2.5rem;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.25s;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-gold:hover { background: var(--gold-light); }
+.btn-whatsapp {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--ink-mid);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.btn-whatsapp:hover { color: var(--gold); }
+.btn-whatsapp svg { width: 20px; height: 20px; }
+.hero-right {
+  position: relative;
+  overflow: hidden;
+}
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  filter: grayscale(20%) contrast(1.05);
+}
+.hero-right::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, var(--warm-white) 0%, transparent 8%),
+              linear-gradient(to top, rgba(28,28,26,0.5) 0%, transparent 40%);
+}
+.hero-photo-caption {
+  position: absolute;
+  bottom: 2.5rem;
+  right: 2rem;
+  z-index: 2;
+  text-align: right;
+}
+.hero-photo-caption p {
+  color: rgba(255,255,255,0.9);
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 0.2rem;
+}
+.hero-photo-caption span {
+  color: var(--gold-light);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ── GOLD RULE ── */
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  opacity: 0.4;
+  margin: 0;
+}
+
+/* ── CREDIBILITY STRIP ── */
+#credibility {
+  background: var(--slate);
+  padding: 2rem 3rem;
+}
+.cred-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 3rem;
+  align-items: center;
+  justify-content: center;
+}
+.cred-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(255,255,255,0.7);
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+}
+.cred-dot {
+  width: 4px; height: 4px;
+  border-radius: 50%;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+
+/* ── SECTIONS ── */
+section { padding: 6rem 3rem; }
+.container { max-width: 1100px; margin: 0 auto; }
+.section-eyebrow {
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.section-eyebrow::after {
+  content: '';
+  display: block;
+  width: 32px; height: 1px;
+  background: var(--gold);
+  opacity: 0.5;
+}
+h2.serif {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 1.5rem;
+}
+h2.serif em { font-style: italic; color: var(--gold); }
+.arabic-sub {
+  font-family: var(--arabic);
+  font-size: 1.1rem;
+  color: var(--ink-faint);
+  direction: rtl;
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+.body-text {
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.85;
+  max-width: 580px;
+}
+
+/* ── FOR SECTION ── */
+#for { background: var(--warm-white); border-top: 1px solid var(--rule); }
+.for-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--rule);
+  margin-top: 3.5rem;
+  border: 1px solid var(--rule);
+}
+.for-card {
+  background: var(--warm-white);
+  padding: 2.5rem 2rem;
+  transition: background 0.2s;
+}
+.for-card:hover { background: var(--gold-pale); }
+.for-card-num {
+  font-family: var(--serif);
+  font-size: 2.5rem;
+  font-weight: 300;
+  color: var(--rule);
+  margin-bottom: 1rem;
+  letter-spacing: -0.04em;
+}
+.for-card h3 {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+}
+.for-card .for-card-ar {
+  font-family: var(--arabic);
+  font-size: 0.85rem;
+  color: var(--gold);
+  direction: rtl;
+  margin-bottom: 0.75rem;
+}
+.for-card p {
+  font-size: 0.82rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.7;
+}
+
+/* ── ABOUT ── */
+#about { background: var(--paper); border-top: 1px solid var(--rule); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 5rem;
+  align-items: start;
+}
+.about-credentials {
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.cred-line {
+  display: grid;
+  grid-template-columns: 1rem 1fr;
+  gap: 0.75rem;
+  align-items: start;
+}
+.cred-line-dot {
+  width: 4px; height: 4px;
+  border-radius: 50%;
+  background: var(--gold);
+  margin-top: 0.45rem;
+}
+.cred-line-text {
+  font-size: 0.82rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.5;
+}
+.about-image-wrap {
+  position: relative;
+}
+.about-image-wrap img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  object-position: center top;
+  filter: grayscale(15%);
+}
+.about-image-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(transparent, rgba(28,28,26,0.8));
+  padding: 3rem 2rem 2rem;
+}
+.about-image-overlay blockquote {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.5;
+  border-left: 2px solid var(--gold);
+  padding-left: 1rem;
+}
+
+/* ── HOW IT WORKS ── */
+#how { background: var(--warm-white); border-top: 1px solid var(--rule); }
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  margin-top: 3.5rem;
+  position: relative;
+}
+.steps-grid::before {
+  content: '';
+  position: absolute;
+  top: 1.2rem; left: 2rem; right: 2rem;
+  height: 1px;
+  background: linear-gradient(to right, var(--gold) 0%, var(--rule) 100%);
+  opacity: 0.4;
+}
+.step {
+  padding: 0 2rem 0 0;
+  padding-top: 0;
+}
+.step-num {
+  font-family: var(--serif);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.step-num::before {
+  content: '';
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+.step h3 {
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+.step .step-ar {
+  font-family: var(--arabic);
+  font-size: 0.8rem;
+  color: var(--gold);
+  direction: rtl;
+  margin-bottom: 0.6rem;
+}
+.step p {
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.7;
+}
+
+/* ── PRICING ── */
+#pricing { background: var(--paper); border-top: 1px solid var(--rule); }
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 3.5rem;
+}
+.tier {
+  border: 1px solid var(--rule);
+  background: var(--warm-white);
+  padding: 2.5rem;
+  position: relative;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.tier:hover {
+  border-color: var(--gold);
+  box-shadow: 0 4px 32px rgba(184,151,90,0.1);
+}
+.tier.featured {
+  background: var(--slate);
+  border-color: var(--gold);
+}
+.tier-badge {
+  position: absolute;
+  top: -1px; left: 2rem;
+  background: var(--gold);
+  color: var(--warm-white);
+  font-size: 0.6rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.7rem;
+}
+.tier-name {
+  font-size: 0.65rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 0.5rem;
+}
+.tier.featured .tier-name { color: rgba(255,255,255,0.5); }
+.tier-name-ar {
+  font-family: var(--arabic);
+  font-size: 0.85rem;
+  color: var(--gold);
+  direction: rtl;
+  margin-bottom: 1rem;
+}
+.tier-price-usd {
+  font-family: var(--serif);
+  font-size: 3rem;
+  font-weight: 300;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  line-height: 1;
+  margin-bottom: 0.15rem;
+}
+.tier.featured .tier-price-usd { color: var(--warm-white); }
+.tier-price-aed {
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: var(--gold);
+  margin-bottom: 1.75rem;
+  letter-spacing: 0.04em;
+}
+.tier-features {
+  list-style: none;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.tier-features li {
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  line-height: 1.5;
+}
+.tier.featured .tier-features li { color: rgba(255,255,255,0.7); }
+.tier-features li::before {
+  content: '';
+  width: 4px; height: 4px;
+  border-radius: 50%;
+  background: var(--gold);
+  flex-shrink: 0;
+  margin-top: 0.4rem;
+}
+.btn-tier {
+  display: block;
+  text-align: center;
+  padding: 0.85rem;
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.25s;
+  text-decoration: none;
+  width: 100%;
+}
+.btn-tier:hover { background: var(--gold); color: var(--warm-white); }
+.tier.featured .btn-tier {
+  background: var(--gold);
+  color: var(--warm-white);
+}
+.tier.featured .btn-tier:hover { background: var(--gold-light); }
+.pricing-note {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: var(--ink-faint);
+  letter-spacing: 0.04em;
+}
+
+/* ── PROMISE ── */
+#promise {
+  background: var(--slate);
+  padding: 7rem 3rem;
+  text-align: center;
+}
+.promise-inner { max-width: 700px; margin: 0 auto; }
+.promise-rule {
+  width: 60px; height: 1px;
+  background: var(--gold);
+  margin: 0 auto 2.5rem;
+  opacity: 0.6;
+}
+blockquote.promise {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.4;
+  color: rgba(255,255,255,0.92);
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+.promise-ar {
+  font-family: var(--arabic);
+  font-size: 1rem;
+  color: var(--gold-light);
+  direction: rtl;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+.promise-attr {
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+
+/* ── FAQ ── */
+#faq { background: var(--warm-white); border-top: 1px solid var(--rule); }
+.faq-list { margin-top: 3rem; }
+.faq-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.faq-item:first-child { border-top: 1px solid var(--rule); }
+.faq-q {
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.5;
+}
+.faq-q-ar {
+  font-family: var(--arabic);
+  font-size: 0.82rem;
+  color: var(--gold);
+  direction: rtl;
+  margin-top: 0.25rem;
+}
+.faq-a {
+  font-size: 0.82rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.75;
+}
+
+/* ── BOOK ── */
+#book {
+  background: var(--paper);
+  border-top: 1px solid var(--rule);
+  padding: 6rem 3rem;
+  text-align: center;
+}
+.book-inner { max-width: 600px; margin: 0 auto; }
+.book-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--ink);
+  padding: 3rem;
+  color: rgba(255,255,255,0.35);
+  font-size: 0.72rem;
+  font-weight: 300;
+  line-height: 1.8;
+}
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+.footer-brand {
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.06em;
+}
+.footer-brand-ar {
+  font-family: var(--arabic);
+  font-size: 0.9rem;
+  color: var(--gold);
+  direction: rtl;
+  margin-bottom: 1rem;
+}
+
+/* ── WHATSAPP FLOAT ── */
+.whatsapp-float {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 200;
+  width: 56px; height: 56px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+}
+.whatsapp-float:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(37,211,102,0.45);
+}
+.whatsapp-float svg { width: 28px; height: 28px; fill: white; }
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade { animation: fadeUp 0.8s ease both; }
+.delay-1 { animation-delay: 0.15s; }
+.delay-2 { animation-delay: 0.3s; }
+.delay-3 { animation-delay: 0.45s; }
+.delay-4 { animation-delay: 0.6s; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  #hero { grid-template-columns: 1fr; }
+  .hero-right { height: 50vw; min-height: 300px; }
+  .hero-left { padding: 4rem 1.5rem 3rem; }
+  .hero-left::after { display: none; }
+  .about-grid { grid-template-columns: 1fr; }
+  .steps-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .steps-grid::before { display: none; }
+  .pricing-grid { grid-template-columns: 1fr; }
+  .for-grid { grid-template-columns: 1fr; }
+  .faq-item { grid-template-columns: 1fr; gap: 0.75rem; }
+  .footer-inner { grid-template-columns: 1fr; }
+  nav { padding: 0 1.5rem; }
+  section { padding: 4rem 1.5rem; }
+  .nav-right { gap: 1rem; }
+  .nav-link { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/15022426370" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="https://atlasspineuae.com">
+    <span class="nav-logo-en">ATLAS SPINE</span>
+    <span class="nav-logo-ar">أطلس للعمود الفقري</span>
+  </a>
+  <div class="nav-right">
+    <a href="#about" class="nav-link">About</a>
+    <a href="#pricing" class="nav-link">Pricing</a>
+    <a href="#faq" class="nav-link">FAQ</a>
+    <button class="nav-cta" onclick="openCalendly()">Book Consultation</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow fade">Fellowship-Trained American Spine Surgeon</p>
+    <h1 class="hero-headline-en fade delay-1">A straight answer<br>about your <em>spine.</em></h1>
+    <p class="hero-headline-ar fade delay-2">إجابة واضحة حول عمودك الفقري</p>
+    <p class="hero-sub fade delay-3">Independent second opinions from a board-certified spine surgeon with over 5,000 procedures. No hospital agenda. No pressure. Just clarity — delivered by telemedicine, wherever you are.</p>
+    <div class="hero-actions fade delay-4">
+      <button class="btn-gold" onclick="openCalendly()">Book Your Consultation</button>
+      <a href="https://wa.me/15022426370" target="_blank" class="btn-whatsapp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Dr. V
+      </a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://raw.githubusercontent.com/vvemuriloc-ai/nobsspineconsults/main/1T3A9380-2.jpg" alt="Dr. Venu Vemuri, DO — Board-Certified Spine Surgeon">
+    <div class="hero-photo-caption">
+      <p>Dr. Venu Vemuri, DO</p>
+      <span>Board-Certified · Fellowship-Trained · 5,000+ Procedures</span>
+    </div>
+  </div>
+</section>
+
+<!-- GOLD RULE -->
+<div class="gold-rule"></div>
+
+<!-- CREDIBILITY -->
+<div id="credibility">
+  <div class="cred-grid">
+    <div class="cred-item"><span class="cred-dot"></span>Board-Certified Spine Surgeon</div>
+    <div class="cred-item"><span class="cred-dot"></span>Fellowship-Trained, Norton Leatherman Spine Center</div>
+    <div class="cred-item"><span class="cred-dot"></span>5,000+ Spine Procedures</div>
+    <div class="cred-item"><span class="cred-dot"></span>Independent Practice — No Hospital Agenda</div>
+    <div class="cred-item"><span class="cred-dot"></span>Telemedicine — Available Worldwide</div>
+  </div>
+</div>
+
+<!-- FOR WHOM -->
+<section id="for">
+  <div class="container">
+    <p class="section-eyebrow">Who This Is For</p>
+    <h2 class="serif">For patients who deserve<br><em>more than a rushed opinion.</em></h2>
+    <p class="arabic-sub">للمرضى الذين يستحقون رأياً طبياً واضحاً وصادقاً</p>
+    <div class="for-grid">
+      <div class="for-card">
+        <div class="for-card-num">01</div>
+        <h3>Conflicting Recommendations</h3>
+        <p class="for-card-ar">آراء طبية متضاربة</p>
+        <p>You have seen multiple surgeons and received different recommendations. You need one clear, honest opinion from a specialist with no stake in the outcome.</p>
+      </div>
+      <div class="for-card">
+        <div class="for-card-num">02</div>
+        <h3>Considering Surgery Abroad</h3>
+        <p class="for-card-ar">التفكير في الجراحة خارج البلاد</p>
+        <p>Before traveling to the US or Europe for a spine procedure, you want an independent evaluation of whether surgery is truly necessary and what type is appropriate.</p>
+      </div>
+      <div class="for-card">
+        <div class="for-card-num">03</div>
+        <h3>Clarity Before Deciding</h3>
+        <p class="for-card-ar">الوضوح قبل اتخاذ القرار</p>
+        <p>Spine surgery is one of the most consequential healthcare decisions you will make. You want a second set of expert eyes on your imaging and clinical history before you commit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <p class="section-eyebrow">About Dr. Vemuri</p>
+        <h2 class="serif">Fellowship-trained.<br>Independent.<br><em>No agenda.</em></h2>
+        <p class="arabic-sub">متخصص مستقل بلا مصالح مؤسسية</p>
+        <p class="body-text">I am Venu Vemuri, DO — a board-certified, fellowship-trained minimally invasive spine surgeon and founder of miiSpine in Louisville, Kentucky. I have performed over 5,000 spine procedures and left a large hospital system to build an independent practice, because I believe patients deserve a surgeon whose only loyalty is to them.</p>
+        <p class="body-text" style="margin-top:1rem;">I built Atlas Spine because Gulf patients deserve the same access to an honest, unbiased surgical opinion that I give my patients in Louisville — delivered with the same directness, and the same commitment to telling you what you actually need to hear.</p>
+        <div class="about-credentials">
+          <div class="cred-line"><div class="cred-line-dot"></div><div class="cred-line-text">Board-Certified, American Osteopathic Board of Orthopedic Surgery</div></div>
+          <div class="cred-line"><div class="cred-line-dot"></div><div class="cred-line-text">Fellowship-Trained, Norton Leatherman Spine Center, Louisville, Kentucky</div></div>
+          <div class="cred-line"><div class="cred-line-dot"></div><div class="cred-line-text">5,000+ spine procedures — minimally invasive and complex reconstruction</div></div>
+          <div class="cred-line"><div class="cred-line-dot"></div><div class="cred-line-text">Founder, miiSpine — independent outpatient spine practice</div></div>
+          <div class="cred-line"><div class="cred-line-dot"></div><div class="cred-line-text">Personal experience as a spine fusion patient</div></div>
+        </div>
+      </div>
+      <div class="about-image-wrap">
+        <img src="https://raw.githubusercontent.com/vvemuriloc-ai/nobsspineconsults/main/1T3A9380-2.jpg" alt="Dr. Venu Vemuri, DO">
+        <div class="about-image-overlay">
+          <blockquote>"If surgery is not the right answer for you, I will tell you clearly — and explain exactly why."</blockquote>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="container">
+    <p class="section-eyebrow">The Process</p>
+    <h2 class="serif">Four steps to <em>clarity.</em></h2>
+    <p class="arabic-sub">أربع خطوات للوضوح</p>
+    <div class="steps-grid">
+      <div class="step">
+        <p class="step-num">01</p>
+        <h3>Select Your Consultation</h3>
+        <p class="step-ar">اختر استشارتك</p>
+        <p>Choose the level of review appropriate for your situation — from a focused imaging review to a comprehensive surgical decision consultation.</p>
+      </div>
+      <div class="step">
+        <p class="step-num">02</p>
+        <h3>Upload Your Records</h3>
+        <p class="step-ar">أرسل ملفاتك الطبية</p>
+        <p>Securely submit your MRI, CT scans, X-rays, and prior clinical reports. DICOM and standard formats accepted.</p>
+      </div>
+      <div class="step">
+        <p class="step-num">03</p>
+        <h3>Consult with Dr. Vemuri</h3>
+        <p class="step-ar">استشارة مع الدكتور فيموري</p>
+        <p>Review your case live by telemedicine or receive a detailed written report — your choice, on your schedule.</p>
+      </div>
+      <div class="step">
+        <p class="step-num">04</p>
+        <h3>Receive Your Recommendation</h3>
+        <p class="step-ar">احصل على توصيتك</p>
+        <p>A clear, written summary of your diagnosis, the recommendation — surgery or no surgery — and the reasoning behind it. Yours to keep and share with any surgeon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <p class="section-eyebrow">Investment</p>
+    <h2 class="serif">Transparent pricing.<br><em>No surprises.</em></h2>
+    <p class="arabic-sub">أسعار شفافة — بدون مفاجآت</p>
+    <div class="pricing-grid">
+
+      <div class="tier">
+        <p class="tier-name">Essential</p>
+        <p class="tier-name-ar">الأساسي</p>
+        <p class="tier-price-usd">$299</p>
+        <p class="tier-price-aed">AED 1,098 · Cash-pay, no insurance required</p>
+        <ul class="tier-features">
+          <li>Personal review of MRI, CT, or X-rays by Dr. Vemuri</li>
+          <li>Review of prior clinical notes and reports</li>
+          <li>Surgery vs. no surgery verdict</li>
+          <li>Written summary in plain English</li>
+          <li>Delivered within 48–72 hours</li>
+        </ul>
+        <button class="btn-tier" onclick="openCalendly()">Begin — $299</button>
+      </div>
+
+      <div class="tier featured">
+        <div class="tier-badge">Most Selected</div>
+        <p class="tier-name">Live Consultation</p>
+        <p class="tier-name-ar">الاستشارة المباشرة</p>
+        <p class="tier-price-usd">$499</p>
+        <p class="tier-price-aed">AED 1,832 · Cash-pay, no insurance required</p>
+        <ul class="tier-features">
+          <li>Everything in Essential</li>
+          <li>Live 45-minute telemedicine session with Dr. Vemuri</li>
+          <li>Real-time imaging walkthrough on screen</li>
+          <li>Direct answers to your questions</li>
+          <li>Written summary provided after session</li>
+        </ul>
+        <button class="btn-tier" onclick="openCalendly()">Begin — $499</button>
+      </div>
+
+      <div class="tier">
+        <p class="tier-name">Surgical Decision</p>
+        <p class="tier-name-ar">قرار جراحي</p>
+        <p class="tier-price-usd">$899</p>
+        <p class="tier-price-aed">AED 3,302 · Cash-pay, no insurance required</p>
+        <ul class="tier-features">
+          <li>Everything in Live Consultation</li>
+          <li>Comprehensive medical history review</li>
+          <li>Proprietary surgical risk stratification</li>
+          <li>Detailed written report with risk profile</li>
+          <li>Appropriate for pre-surgical second opinions</li>
+        </ul>
+        <button class="btn-tier" onclick="openCalendly()">Begin — $899</button>
+      </div>
+
+    </div>
+    <p class="pricing-note">All consultations conducted personally by Dr. Vemuri · Payment processed securely via Stripe · Available worldwide</p>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section id="promise">
+  <div class="promise-inner">
+    <div class="promise-rule"></div>
+    <blockquote class="promise">"If surgery is not the right answer, I will tell you so — clearly, directly, and without reservation."</blockquote>
+    <p class="promise-ar">"إذا لم تكن الجراحة الإجابة الصحيحة، سأخبرك بذلك بوضوح وصراحة."</p>
+    <p class="promise-attr">— Dr. Venu Vemuri, DO · Atlas Spine</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <p class="section-eyebrow">Questions</p>
+    <h2 class="serif">Before you reach out.</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div>
+          <p class="faq-q">Is this an emergency service?</p>
+          <p class="faq-q-ar">هل هذه خدمة طوارئ؟</p>
+        </div>
+        <p class="faq-a">No. Atlas Spine provides advisory second opinions for patients with chronic or ongoing spine conditions. If you are experiencing a neurological emergency — sudden weakness, loss of bladder or bowel control — please seek emergency care immediately.</p>
+      </div>
+      <div class="faq-item">
+        <div>
+          <p class="faq-q">Can I pursue treatment anywhere after my consultation?</p>
+          <p class="faq-q-ar">هل يمكنني العلاج في أي مكان بعد الاستشارة؟</p>
+        </div>
+        <p class="faq-a">Yes, absolutely. The recommendation you receive belongs to you. You are under no obligation to pursue treatment with Dr. Vemuri or any affiliated provider. Many patients use this consultation to make more informed decisions with their local surgeon.</p>
+      </div>
+      <div class="faq-item">
+        <div>
+          <p class="faq-q">What imaging do I need to provide?</p>
+          <p class="faq-q-ar">ما نوع الصور الطبية المطلوبة؟</p>
+        </div>
+        <p class="faq-a">MRI is most valuable. CT scans and X-rays are also useful and can be reviewed alongside MRI. DICOM files from your imaging center are preferred, but high-resolution PDF reports and images are also accepted.</p>
+      </div>
+      <div class="faq-item">
+        <div>
+          <p class="faq-q">Is this service confidential?</p>
+          <p class="faq-q-ar">هل هذه الخدمة سرية؟</p>
+        </div>
+        <p class="faq-a">Yes. All consultations are conducted with complete discretion. Your medical information is handled with the same confidentiality standards applied to all clinical consultations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="book">
+  <div class="book-inner">
+    <p class="section-eyebrow" style="justify-content:center;">Begin Your Consultation</p>
+    <h2 class="serif" style="margin-bottom:0.5rem;">Ready for a <em>clear answer?</em></h2>
+    <p class="arabic-sub" style="text-align:center;">هل أنت مستعد للحصول على إجابة واضحة؟</p>
+    <p style="font-size:0.85rem; font-weight:300; color:var(--ink-mid); line-height:1.8;">Book your consultation online or reach Dr. Vemuri directly via WhatsApp. Most consultations are scheduled within 48 hours.</p>
+    <div class="book-actions">
+      <button class="btn-gold" onclick="openCalendly()">Book Online</button>
+      <a href="https://wa.me/15022426370" target="_blank" class="btn-whatsapp" style="font-size:0.82rem;">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Message on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <p class="footer-brand">ATLAS SPINE</p>
+      <p class="footer-brand-ar">أطلس للعمود الفقري</p>
+      <p>A service of miiSpine · Louisville, Kentucky · United States</p>
+      <p style="margin-top:0.5rem;">atlasspineuae.com · +1 (502) 242-6370</p>
+    </div>
+    <div>
+      <p style="margin-bottom:0.75rem; color:rgba(255,255,255,0.25); font-size:0.65rem; letter-spacing:0.1em; text-transform:uppercase;">Medical Disclaimer</p>
+      <p>Atlas Spine is an advisory opinion service only. It does not constitute emergency care, does not establish a formal physician-patient relationship, and does not include the prescribing of medications or the performance of procedures. This service is intended for informational and educational purposes. If you are experiencing a medical emergency, contact your local emergency services immediately.</p>
+      <p style="margin-top:0.75rem;">© 2025 miiSpine. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- GSAP + ScrollTrigger -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+<script>
+  function openCalendly() {
+    Calendly.initPopupWidget({ url: 'https://calendly.com/drv-4/45min' });
+    return false;
+  }
+
+  // Register ScrollTrigger
+  gsap.registerPlugin(ScrollTrigger);
+
+  window.addEventListener('DOMContentLoaded', () => {
+
+    // ── NAV: shrink on scroll ──
+    ScrollTrigger.create({
+      start: 'top -80',
+      onEnter: () => document.querySelector('nav').style.height = '56px',
+      onLeaveBack: () => document.querySelector('nav').style.height = '72px'
+    });
+    document.querySelector('nav').style.transition = 'height 0.4s ease';
+
+    // ── HERO: staggered entrance ──
+    const heroTl = gsap.timeline({ delay: 0.2 });
+    heroTl
+      .fromTo('.hero-eyebrow',
+        { opacity: 0, y: 24 },
+        { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out' })
+      .fromTo('.hero-headline-en',
+        { opacity: 0, y: 32 },
+        { opacity: 1, y: 0, duration: 1.0, ease: 'power3.out' }, '-=0.5')
+      .fromTo('.hero-headline-ar',
+        { opacity: 0, y: 20 },
+        { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }, '-=0.6')
+      .fromTo('.hero-sub',
+        { opacity: 0, y: 20 },
+        { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }, '-=0.5')
+      .fromTo('.hero-actions',
+        { opacity: 0, y: 16 },
+        { opacity: 1, y: 0, duration: 0.7, ease: 'power3.out' }, '-=0.4')
+      .fromTo('.hero-right',
+        { opacity: 0, scale: 1.04 },
+        { opacity: 1, scale: 1, duration: 1.4, ease: 'power2.out' }, '-=1.2');
+
+    // ── HERO: subtle parallax on photo ──
+    gsap.to('.hero-right img', {
+      y: '-12%',
+      ease: 'none',
+      scrollTrigger: {
+        trigger: '#hero',
+        start: 'top top',
+        end: 'bottom top',
+        scrub: 1.5
+      }
+    });
+
+    // ── GOLD RULE: draw in ──
+    gsap.fromTo('.gold-rule',
+      { scaleX: 0, transformOrigin: 'center' },
+      {
+        scaleX: 1,
+        duration: 1.2,
+        ease: 'power2.inOut',
+        scrollTrigger: { trigger: '.gold-rule', start: 'top 90%' }
+      });
+
+    // ── CREDIBILITY STRIP: slide up ──
+    gsap.fromTo('.cred-item',
+      { opacity: 0, y: 16 },
+      {
+        opacity: 1, y: 0,
+        duration: 0.6,
+        stagger: 0.1,
+        ease: 'power2.out',
+        scrollTrigger: { trigger: '#credibility', start: 'top 85%' }
+      });
+
+    // ── SECTION EYEBROWS: fade in ──
+    gsap.utils.toArray('.section-eyebrow').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, x: -16 },
+        {
+          opacity: 1, x: 0,
+          duration: 0.7,
+          ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%' }
+        });
+    });
+
+    // ── SERIF HEADINGS: elegant reveal ──
+    gsap.utils.toArray('h2.serif').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, y: 28 },
+        {
+          opacity: 1, y: 0,
+          duration: 1.0,
+          ease: 'power3.out',
+          scrollTrigger: { trigger: el, start: 'top 88%' }
+        });
+    });
+
+    // ── ARABIC SUBTITLES: fade ──
+    gsap.utils.toArray('.arabic-sub').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0 },
+        {
+          opacity: 1,
+          duration: 0.8,
+          delay: 0.2,
+          ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 90%' }
+        });
+    });
+
+    // ── FOR CARDS: stagger up ──
+    gsap.fromTo('.for-card',
+      { opacity: 0, y: 40 },
+      {
+        opacity: 1, y: 0,
+        duration: 0.8,
+        stagger: 0.15,
+        ease: 'power3.out',
+        scrollTrigger: { trigger: '.for-grid', start: 'top 82%' }
+      });
+
+    // ── ABOUT: split reveal ──
+    gsap.fromTo('.about-grid > div:first-child',
+      { opacity: 0, x: -30 },
+      {
+        opacity: 1, x: 0,
+        duration: 1.0,
+        ease: 'power3.out',
+        scrollTrigger: { trigger: '.about-grid', start: 'top 80%' }
+      });
+    gsap.fromTo('.about-image-wrap',
+      { opacity: 0, x: 30 },
+      {
+        opacity: 1, x: 0,
+        duration: 1.0,
+        ease: 'power3.out',
+        scrollTrigger: { trigger: '.about-grid', start: 'top 80%' }
+      });
+    gsap.fromTo('.about-image-overlay blockquote',
+      { opacity: 0, y: 16 },
+      {
+        opacity: 1, y: 0,
+        duration: 0.9,
+        delay: 0.4,
+        ease: 'power2.out',
+        scrollTrigger: { trigger: '.about-image-wrap', start: 'top 70%' }
+      });
+
+    // ── CREDENTIAL LINES: stagger ──
+    gsap.fromTo('.cred-line',
+      { opacity: 0, x: -12 },
+      {
+        opacity: 1, x: 0,
+        duration: 0.5,
+        stagger: 0.1,
+        ease: 'power2.out',
+        scrollTrigger: { trigger: '.about-credentials', start: 'top 85%' }
+      });
+
+    // ── STEPS: cascade ──
+    gsap.fromTo('.step',
+      { opacity: 0, y: 32 },
+      {
+        opacity: 1, y: 0,
+        duration: 0.7,
+        stagger: 0.18,
+        ease: 'power3.out',
+        scrollTrigger: { trigger: '.steps-grid', start: 'top 82%' }
+      });
+
+    // ── PRICING TIERS: stagger ──
+    gsap.fromTo('.tier',
+      { opacity: 0, y: 40, scale: 0.98 },
+      {
+        opacity: 1, y: 0, scale: 1,
+        duration: 0.8,
+        stagger: 0.15,
+        ease: 'power3.out',
+        scrollTrigger: { trigger: '.pricing-grid', start: 'top 82%' }
+      });
+
+    // ── PROMISE: cinematic reveal ──
+    const promiseTl = gsap.timeline({
+      scrollTrigger: { trigger: '#promise', start: 'top 75%' }
+    });
+    promiseTl
+      .fromTo('.promise-rule',
+        { scaleX: 0, transformOrigin: 'center' },
+        { scaleX: 1, duration: 0.8, ease: 'power2.inOut' })
+      .fromTo('blockquote.promise',
+        { opacity: 0, y: 24 },
+        { opacity: 1, y: 0, duration: 1.0, ease: 'power3.out' }, '-=0.2')
+      .fromTo('.promise-ar',
+        { opacity: 0 },
+        { opacity: 1, duration: 0.7, ease: 'power2.out' }, '-=0.4')
+      .fromTo('.promise-attr',
+        { opacity: 0 },
+        { opacity: 1, duration: 0.6, ease: 'power2.out' }, '-=0.3');
+
+    // ── FAQ: stagger ──
+    gsap.fromTo('.faq-item',
+      { opacity: 0, y: 20 },
+      {
+        opacity: 1, y: 0,
+        duration: 0.6,
+        stagger: 0.12,
+        ease: 'power2.out',
+        scrollTrigger: { trigger: '.faq-list', start: 'top 85%' }
+      });
+
+    // ── BOOK SECTION ──
+    gsap.fromTo('.book-inner',
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1, y: 0,
+        duration: 1.0,
+        ease: 'power3.out',
+        scrollTrigger: { trigger: '#book', start: 'top 80%' }
+      });
+
+    // ── GOLD SHIMMER on tier.featured ──
+    gsap.to('.tier.featured', {
+      boxShadow: '0 0 40px rgba(184,151,90,0.25), 0 4px 32px rgba(184,151,90,0.12)',
+      repeat: -1,
+      yoyo: true,
+      duration: 2.5,
+      ease: 'sine.inOut'
+    });
+
+    // ── WHATSAPP FLOAT: bounce in ──
+    gsap.fromTo('.whatsapp-float',
+      { scale: 0, opacity: 0 },
+      { scale: 1, opacity: 1, duration: 0.6, delay: 1.5, ease: 'back.out(1.7)' });
+
+    // ── HOVER: pricing tiers lift ──
+    document.querySelectorAll('.tier:not(.featured)').forEach(tier => {
+      tier.addEventListener('mouseenter', () => {
+        gsap.to(tier, { y: -6, duration: 0.3, ease: 'power2.out' });
+      });
+      tier.addEventListener('mouseleave', () => {
+        gsap.to(tier, { y: 0, duration: 0.3, ease: 'power2.out' });
+      });
+    });
+
+    // ── HOVER: for cards subtle lift ──
+    document.querySelectorAll('.for-card').forEach(card => {
+      card.addEventListener('mouseenter', () => {
+        gsap.to(card, { y: -4, duration: 0.25, ease: 'power2.out' });
+      });
+      card.addEventListener('mouseleave', () => {
+        gsap.to(card, { y: 0, duration: 0.25, ease: 'power2.out' });
+      });
+    });
+
+    // ── CURSOR: gold dot follow (desktop only) ──
+    if (window.innerWidth > 900) {
+      const cursor = document.createElement('div');
+      cursor.style.cssText = `
+        position: fixed; pointer-events: none; z-index: 9999;
+        width: 6px; height: 6px; border-radius: 50%;
+        background: #B8975A; opacity: 0;
+        transition: opacity 0.3s;
+        transform: translate(-50%, -50%);
+      `;
+      document.body.appendChild(cursor);
+
+      const cursorRing = document.createElement('div');
+      cursorRing.style.cssText = `
+        position: fixed; pointer-events: none; z-index: 9998;
+        width: 32px; height: 32px; border-radius: 50%;
+        border: 1px solid rgba(184,151,90,0.4); opacity: 0;
+        transition: opacity 0.3s;
+        transform: translate(-50%, -50%);
+      `;
+      document.body.appendChild(cursorRing);
+
+      document.addEventListener('mousemove', (e) => {
+        cursor.style.opacity = '1';
+        cursorRing.style.opacity = '1';
+        gsap.to(cursor, { x: e.clientX, y: e.clientY, duration: 0.1 });
+        gsap.to(cursorRing, { x: e.clientX, y: e.clientY, duration: 0.35, ease: 'power2.out' });
+      });
+
+      document.querySelectorAll('button, a, .for-card, .tier').forEach(el => {
+        el.addEventListener('mouseenter', () => {
+          gsap.to(cursorRing, { scale: 1.6, borderColor: 'rgba(184,151,90,0.7)', duration: 0.25 });
+          gsap.to(cursor, { scale: 1.5, duration: 0.25 });
+        });
+        el.addEventListener('mouseleave', () => {
+          gsap.to(cursorRing, { scale: 1, borderColor: 'rgba(184,151,90,0.4)', duration: 0.25 });
+          gsap.to(cursor, { scale: 1, duration: 0.25 });
+        });
+      });
+    }
+
+    // ── RESPECT reduced motion ──
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      gsap.globalTimeline.timeScale(100);
+    }
+
+  });
+</script>
+
+</body>
+</html>
